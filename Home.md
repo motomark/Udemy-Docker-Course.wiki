@@ -8,6 +8,7 @@ Refer to associated Chapter code.
 
 Container = Instance of an Image
 Image = Entity we build.
+
 An image can be run multiple times.
 
 ## Installing Docker Section 2.
